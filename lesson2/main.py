@@ -21,10 +21,18 @@ else:
 # not
 print(not True)
 
+# while loop
+i = 0
+while i < 5:
+    print('loop', i)
+    i += 1
 
-# Задачи
-# 1. Пользователь вводит число. Проверить является ли оно двузначным
 
+
+'''
+    Задачи
+    1. Пользователь вводит число. Проверить является ли оно двузначным
+'''
 number = int(input("Введите число"))
 
 if number > 9  and number < 100 :
@@ -42,13 +50,23 @@ else:
     если логин и пароль не совпадают, программа выводит сообщение "Доступ запрещен".
 '''
 
-reg_login, reg_password = input("Придумайте логин"), input("Придумайте пароль")
+# reg_login, reg_password = input("Придумайте логин"), input("Придумайте пароль")
 
-print("Регистрация успешна!")
+# print("Регистрация успешна!")
 
-login, password = input("Введите логин"), input("Введите пароль")
+# login, password = input("Введите логин"), input("Введите пароль")
 
-if reg_login == login and reg_password == password:
-    print("Добро пожаловать")
-else:
-    print("Доступ запрещен")
+# if reg_login == login and reg_password == password:
+#     print("Добро пожаловать")
+# else:
+#     print("Доступ запрещен")
+
+'''
+    Вывести все нечетные числа от 8 до 33
+'''
+
+i = 8
+while i <= 33:
+    if i % 2:
+        print(i)
+    i += 1
